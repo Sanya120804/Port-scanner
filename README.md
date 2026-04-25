@@ -1,6 +1,6 @@
 # Port-scanner
 This Python based ort scanner takes an IP address as input and scans a range of ports whether opened or closed using socket programming.
-#Features
+# Features
 - Accepts target IP address from user
 - Scan multiple ports in a given range
 - Displays status of each port (OPEN/CLOSED)
